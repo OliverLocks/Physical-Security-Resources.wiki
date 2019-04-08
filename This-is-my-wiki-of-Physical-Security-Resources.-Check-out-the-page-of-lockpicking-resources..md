@@ -1,1 +1,1 @@
-Welcome to the Physical-Security-Resources wiki!
+Welcome to the Physical-Security-Resources wiki! Check out the page of lockpicking resources.
