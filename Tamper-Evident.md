@@ -1,3 +1,4 @@
+Basic resources 
 1. https://seals.com/index.php/blog/ultimate-guide-security-seals/ (History and overview of tamper evident devices)
 
 2. https://www.foodmag.com.au/sealing-in-safety-the-importance-of-tamper-evidence/ (Why use tamper evident devices in the food industry?)
