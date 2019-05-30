@@ -18,3 +18,5 @@ Basic Resources
 9. https://ro.ecu.edu.au/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1202&context=ism (Evaluating IP surveillance camera vulnerabilities)
 
 10. https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwjjjpzfv8HiAhUCqZ4KHXhhDaAQFjAAegQIARAC&url=https%3A%2F%2Fwww.mdpi.com%2F2224-2708%2F7%2F3%2F28%2Fpdf&usg=AOvVaw2I92fCX_VJWnACLCaOskX0 (Security Vulnerabilities in Bluetooth Technology as Used in IoT)
+
+11. http://www.naimark.net/projects/zap/howto.html (Zapping Cameras with Lasers)
