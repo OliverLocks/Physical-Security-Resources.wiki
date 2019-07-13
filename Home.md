@@ -1,1 +1,1 @@
-Welcome to the Physical-Security-Resources wiki! Check out the page of lockpicking resources.
+Welcome to the Physical-Security-Resources wiki! Check out the pages for lockpicking resources, security camera resources, and tamper evident resources.
