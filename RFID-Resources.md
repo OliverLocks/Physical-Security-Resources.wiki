@@ -1,3 +1,4 @@
+Basic Resources
 1.	https://www.atlasrfidstore.com/rfid-beginners-guide/ (Intro to RFID systems, types and applications)
 
 2.	https://www.getkisi.com/guides/rfid-access-control (RFID cards, readers, control panels, and pros and cons)
